@@ -1,0 +1,22 @@
+{
+  "TaskName": "circleofcircles",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeBandPower": {
+      "PassbandHz": [
+        250,
+        5000
+      ],
+      "BinSizeMs": 20
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 303.22,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 192,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

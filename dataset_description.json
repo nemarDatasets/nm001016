@@ -1,0 +1,34 @@
+{
+  "Name": "Data from: Measuring instability in chronic human intracortical neural recordings towards stable, long-term brain-computer interfaces",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Tsam Kiu Pun",
+    "Mona Khoshnevis",
+    "Thomas Hosman",
+    "Guy Wilson",
+    "Anastasia Kapitonava",
+    "Foram Kamdar",
+    "Jaimie Henderson",
+    "John Simeral",
+    "Carlos Vargas-Irwin",
+    "Matthew Harrison",
+    "Leigh Hochberg"
+  ],
+  "EthicsApprovals": [
+    "The Institutional Review Boards of Mass General Brigham/Massachusetts General Hospital, Brown University, Providence VA Medical Center, and Stanford University granted permission for this study. All ethical regulations relevant to human research participants were followed. (europepmc:PMC11494208 (doi:10.1038/s42003-024-06784-4))"
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.n2z34tn5s",
+    "https://doi.org/10.1038/s42003-024-06784-4"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.n2z34tn5s",
+      "DOI": "doi:10.5061/dryad.n2z34tn5s"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

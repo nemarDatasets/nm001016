@@ -1,0 +1,19 @@
+{
+  "TaskName": "fitts",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "NonCausalThresholdCrossings": {
+      "BinSizeMs": 20,
+      "Note": "T5 MINDFUL block provides nctx binned threshold crossings (spikePower omitted in source)"
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 240.0,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 192,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}
