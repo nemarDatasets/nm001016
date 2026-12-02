@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Measuring instability in chronic human intracortical neural recordings towards stable, long-term brain-computer interfaces",
-  "description": "Longitudinal intracortical brain-computer interface recordings from two participants with tetraplegia enrolled in the BrainGate2 pilot clinical trial. Data are 192-channel Utah-array spike-band power (20 ms bins, 50 Hz) collected across post-implant days while participants used fixed decoders for 2D cursor control in radial target tasks, Fitts tasks, and free computer use. The dataset supports study of recording instability for stable, long-term brain-computer interfaces.",
-  "methods_description": "Spike-band power (250-5,000 Hz passband) from 192 Utah-array channels was binned at 20 ms (50 Hz) during cursor tasks (circleofcircles, fitts) and personal computer use. Recordings span 142 days for sub-T11 and 28 days for sub-T5. The Dryad release was converted unchanged to continuous BrainVision files with trial events exported to TSV.",
+  "description": "Longitudinal intracortical brain-computer interface recordings from two participants with tetraplegia enrolled in the BrainGate2 pilot clinical trial. Data consist of 192-channel Utah-array spike-band power (20 ms bins, 50 Hz) collected across multiple post-implant days while participants used fixed decoders for 2D cursor control in radial target tasks, Fitts tasks, and free computer use. The dataset supports analysis of recording instability in chronic human intracortical recordings for stable, long-term brain-computer interfaces.",
+  "methods_description": "Spike-band power (250-5,000 Hz passband) from two 96-channel Utah arrays (192 channels total) was binned at 20 ms and sampled at 50 Hz during cursor control tasks (circleofcircles, fitts) and personal computer use. Recordings spanned 142 days for sub-T11 and 28 days for sub-T5. The Dryad release was converted unchanged to continuous BrainVision files with trial events exported to events.tsv.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,7 @@
       "term": "tetraplegia"
     },
     {
-      "term": "recording stability"
+      "term": "recording instability"
     },
     {
       "term": "iEEG"
