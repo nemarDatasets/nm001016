@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Measuring instability in chronic human intracortical neural recordings towards stable, long-term brain-computer interfaces",
+  "description": "Intracortical microelectrode array recordings from two participants in the BrainGate clinical trial, collected during brain-computer interface tasks (circle-of-circles, Fitts, and personal use). The dataset supports quantifying the instability of chronic human intracortical neural recordings, with the aim of developing stable, long-term brain-computer interfaces. It is a signal-identical BIDS conversion of the original Dryad release.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Tsam Kiu Pun": {
       "orcid": "0000-0002-7257-7867"
@@ -16,6 +20,28 @@
     "Matthew Harrison": {},
     "Leigh Hochberg": {}
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "intracortical recordings"
+    },
+    {
+      "term": "recording instability"
+    },
+    {
+      "term": "chronic recordings"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.n2z34tn5s",
@@ -38,14 +64,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: Measuring instability in chronic human intracortical neural recordings towards stable, long-term brain-computer interfaces",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "573 MB (109 files)"
   ],
@@ -57,29 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains chronic intracortical neural recordings from human participants in the BrainGate brain-computer interface research setting, formatted in BIDS as iEEG. It supports the quantification of recording instability across sessions, a major obstacle to stable, long-term brain-computer interfaces. The data accompany a Communications Biology study that measured and characterized this instability.",
-  "keywords": [
-    {
-      "term": "intracortical recordings"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "recording instability"
-    },
-    {
-      "term": "chronic implants"
-    },
-    {
-      "term": "neural decoding"
-    }
-  ],
-  "source_hash": "d37f9757670472b37df20a4e7ddfe4216894b6b2f1fd0f95a6623eaefc667d7c"
+  "source_hash": "cc1f8f119d7ccc764ddeb0e045d39cb0e11194d829b8c5f8a722173e9915d275"
 }
