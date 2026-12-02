@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Measuring instability in chronic human intracortical neural recordings towards stable, long-term brain-computer interfaces",
-  "description": "Longitudinal intracortical brain-computer interface recordings from two participants with tetraplegia enrolled in the BrainGate2 pilot clinical trial. Data comprise 192-channel Utah array spike-band power (20 ms bins, 50 Hz) collected across multiple post-implant days during 2D cursor control tasks and free computer use with fixed decoders. The dataset supports analysis of recording instability in chronic human intracortical recordings for stable long-term BCIs.",
+  "description": "Longitudinal intracortical brain-computer interface recordings from two participants with tetraplegia enrolled in the BrainGate2 pilot clinical trial. Data are 192-channel Utah-array spike-band power (20 ms bins, 50 Hz) collected across post-implant days while participants used fixed decoders for 2D cursor control in radial target tasks, Fitts tasks, and free computer use. The dataset supports study of recording instability for stable, long-term brain-computer interfaces.",
+  "methods_description": "Spike-band power (250-5,000 Hz passband) from 192 Utah-array channels was binned at 20 ms (50 Hz) during cursor tasks (circleofcircles, fitts) and personal computer use. Recordings span 142 days for sub-T11 and 28 days for sub-T5. The Dryad release was converted unchanged to continuous BrainVision files with trial events exported to TSV.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,7 +40,7 @@
       "term": "tetraplegia"
     },
     {
-      "term": "recording instability"
+      "term": "recording stability"
     },
     {
       "term": "iEEG"
@@ -78,11 +79,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "192-channel Utah array recordings of spike-band power (250-5,000 Hz passband, 20 ms bins) were collected while participants used fixed decoders for 2D cursor control (circleofcircles, fitts tasks) and personal computer use across 21 post-implant day sessions. The Dryad release was converted unchanged to continuous BrainVision files with trial events exported to TSV.",
-  "source_hash": "cfb271a81c4a886fd31e1c683f084d089513089cc9288d4aa48cb56a2edefec9"
+  "source_hash": "089199d20b07babb0c9961ac03c6c37ee6f0237f9e873e0278bc737bad3ceeb9"
 }
