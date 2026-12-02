@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Measuring instability in chronic human intracortical neural recordings towards stable, long-term brain-computer interfaces",
-  "description": "Intracortical microelectrode array recordings from two participants in the BrainGate clinical trial, collected during brain-computer interface tasks (circle-of-circles, Fitts, and personal use). The dataset supports quantifying the instability of chronic human intracortical neural recordings, with the aim of developing stable, long-term brain-computer interfaces. It is a signal-identical BIDS conversion of the original Dryad release.",
+  "description": "Longitudinal intracortical brain-computer interface recordings from two participants with tetraplegia enrolled in the BrainGate2 pilot clinical trial. Data comprise 192-channel Utah array spike-band power (20 ms bins, 50 Hz) collected across multiple post-implant days during 2D cursor control tasks and free computer use with fixed decoders. The dataset supports analysis of recording instability in chronic human intracortical recordings for stable long-term BCIs.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,24 +22,27 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "brain-computer interface"
+      "term": "intracortical recording"
     },
     {
-      "term": "intracortical recordings"
+      "term": "Utah array"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "tetraplegia"
     },
     {
       "term": "recording instability"
     },
     {
-      "term": "chronic recordings"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -80,5 +83,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "cc1f8f119d7ccc764ddeb0e045d39cb0e11194d829b8c5f8a722173e9915d275"
+  "methods_description": "192-channel Utah array recordings of spike-band power (250-5,000 Hz passband, 20 ms bins) were collected while participants used fixed decoders for 2D cursor control (circleofcircles, fitts tasks) and personal computer use across 21 post-implant day sessions. The Dryad release was converted unchanged to continuous BrainVision files with trial events exported to TSV.",
+  "source_hash": "cfb271a81c4a886fd31e1c683f084d089513089cc9288d4aa48cb56a2edefec9"
 }
