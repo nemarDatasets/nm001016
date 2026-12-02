@@ -2,6 +2,11 @@
 
 BIDS-formatted IEEG dataset prepared for open release on NEMAR under **CC0-1.0**.
 
+
+## Citation and contact
+
+Tsam Kiu Pun, Mona Khoshnevis, Thomas Hosman, Guy Wilson, Anastasia Kapitonava, Foram Kamdar, Jaimie Henderson, John Simeral, Carlos Vargas-Irwin, Matthew Harrison, Leigh Hochberg. "Data from: Measuring instability in chronic human intracortical neural recordings towards stable, long-term brain-computer interfaces". https://datadryad.org/dataset/doi:10.5061/dryad.n2z34tn5s. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source & Attribution
 
 - **Source URL:** https://datadryad.org/dataset/doi:10.5061/dryad.n2z34tn5s
@@ -11,3 +16,12 @@ BIDS-formatted IEEG dataset prepared for open release on NEMAR under **CC0-1.0**
 ## Ethics Approval
 
 > The Institutional Review Boards of Mass General Brigham/Massachusetts General Hospital, Brown University, Providence VA Medical Center, and Stanford University granted permission for this study. All ethical regulations relevant to human research participants were followed. (europepmc:PMC11494208 (doi:10.1038/s42003-024-06784-4))
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The Institutional Review Boards of Mass General Brigham/Massachusetts General Hospital, Brown University, Providence VA Medical Center, and Stanford University granted permission for this study. All ethical regulations relevant to human research participants were followed. (europepmc:PMC11494208 (doi:10.1038/s42003-024-06784-4)).
+
+## At a glance
+
+- 2 participant(s); task(s): circleofcircles, fitts, personaluse (conversion is signal-identical; details in Conversion below).
