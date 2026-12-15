@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Measuring instability in chronic human intracortical neural recordings towards stable, long-term brain-computer interfaces",
-  "description": "Longitudinal intracortical brain-computer interface recordings from two participants with tetraplegia enrolled in the BrainGate2 pilot clinical trial. Data consist of 192-channel Utah-array spike-band power (20 ms bins, 50 Hz) collected across multiple post-implant days while participants used fixed decoders for 2D cursor control in radial target tasks, Fitts tasks, and free computer use. The dataset supports analysis of recording instability in chronic human intracortical recordings for stable, long-term brain-computer interfaces.",
-  "methods_description": "Spike-band power (250-5,000 Hz passband) from two 96-channel Utah arrays (192 channels total) was binned at 20 ms and sampled at 50 Hz during cursor control tasks (circleofcircles, fitts) and personal computer use. Recordings spanned 142 days for sub-T11 and 28 days for sub-T5. The Dryad release was converted unchanged to continuous BrainVision files with trial events exported to events.tsv.",
+  "description": "Longitudinal intracortical brain-computer interface recordings from two participants with tetraplegia enrolled in the BrainGate2 pilot clinical trial. Each recording holds 192 Utah-array channels of 20 ms binned spike-band power (250-5,000 Hz). Participants used fixed decoders for 2D cursor control across multiple post-implant days, spanning 28 to 142 days. The data support analysis of recording instability for stable, long-term brain-computer interfaces.",
+  "methods_description": "Spike-band power (250-5,000 Hz passband) was computed in 20 ms bins from 192 Utah-array channels and sampled at 50 Hz. Participants performed radial/target cursor tasks (circleofcircles, fitts) and free computer use (personaluse) with fixed decoders. The data were converted unchanged to continuous BrainVision files and organized by post-implant day.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,12 +23,13 @@
   },
   "keywords": [
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "intracortical recording"
     },
     {
-      "term": "intracortical recording"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "Utah array"
@@ -43,7 +44,7 @@
       "term": "recording instability"
     },
     {
-      "term": "iEEG"
+      "term": "BrainGate2"
     }
   ],
   "related_identifiers": [
@@ -85,5 +86,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "089199d20b07babb0c9961ac03c6c37ee6f0237f9e873e0278bc737bad3ceeb9"
+  "source_hash": "8aa3b4bc055c43a148d9454a34b0733d35701874eb1f93677a15500619c69eb3"
 }
