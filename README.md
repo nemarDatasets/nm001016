@@ -46,4 +46,4 @@ Tsam Kiu Pun, Mona Khoshnevis, Thomas Hosman, Guy Wilson, Anastasia Kapitonava, 
 
 ## At a glance
 
-- 2 participant(s); 21 sessions; 54 BrainVision recording(s); 192 channels at 50 Hz (20 ms spike-band power bins); 4.348 h total; task(s): circleofcircles, fitts, personaluse (conversion is signal-identical; details in Conversion above).
+- 2 participant(s); 21 sessions; 54 BrainVision recording(s); 192 channels at 50 Hz (20 ms spike-band power bins); 4.348 h total; task(s): circleofcircles, fitts, personaluse (conversion is converted from upstream recordings; details in Conversion above).
